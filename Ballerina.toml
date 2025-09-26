@@ -1,0 +1,4 @@
+[package]
+org = "testorgdevant"
+name = "cuddly_sniffle"
+version = "1.0.0"
